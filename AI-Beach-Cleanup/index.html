@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Beach Cleanup Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌊 AI Beach Cleanup Assistant</h1>
+    <p>Let's make our beaches cleaner together!</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About Our Project</h2>
+      <p>Organize beach cleanup events and support volunteers.</p>
+    </section>
+
+    <section class="card">
+      <h2>Volunteer Registration</h2>
+      <form id="volunteerForm">
+        <input id="volunteerName" type="text" placeholder="Your name" required>
+        <input id="volunteerEmail" type="email" placeholder="Your email" required>
+        <button type="submit">Register</button>
+      </form>
+      <p id="registrationMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>AI Announcement Generator</h2>
+      <input id="eventDate" type="text" placeholder="Event date">
+      <input id="eventLocation" type="text" placeholder="Beach location">
+      <button id="generateButton">Generate Announcement</button>
+      <div id="announcement" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>Cleanup Checklist</h2>
+      <label><input type="checkbox"> Bring gloves</label>
+      <label><input type="checkbox"> Bring garbage bags</label>
+      <label><input type="checkbox"> Bring water</label>
+      <label><input type="checkbox"> Wear comfortable shoes</label>
+    </section>
+  </main>
+
+  <footer>
+    <p>GEAP 103 Final Project | Created with GitHub Copilot</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
